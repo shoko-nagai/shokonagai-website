@@ -1,1 +1,0 @@
-# shokonagai-website
